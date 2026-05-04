@@ -1,0 +1,36 @@
+Indexing .pio\build\esp32doit-devkit-v1\libFrameworkArduino.a
+Linking .pio\build\esp32doit-devkit-v1\firmware.elf
+Firmware metrics can not be shown. Set the terminal codepage to "utf-8" or "cp65001" on Windows.
+Retrieving maximum program size .pio\build\esp32doit-devkit-v1\firmware.elf
+Checking size .pio\build\esp32doit-devkit-v1\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+Error: The program size (1499489 bytes) is greater than maximum allowed (1310720 bytes)
+RAM:   [==        ]  17.4% (used 57168 bytes from 327680 bytes)
+Flash: [===*** [checkprogsize] Explicit exit, status 1
+=======]  114.4% (used 1499489 bytes from 1310720 bytes)
+
+[FAILED] Took 73.38 seconds
+
+
+
+PAKAI ini agar BERHASIL
+
+board_build.partitions = huge_app.csv
+masukkan dalam platformio.ini
+
+
+
+Linking .pio\build\esp32doit-devkit-v1\firmware.elf
+Firmware metrics can not be shown. Set the terminal codepage to "utf-8" or "cp65001" on Windows.
+Retrieving maximum program size .pio\build\esp32doit-devkit-v1\firmware.elf
+Checking size .pio\build\esp32doit-devkit-v1\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  17.4% (used 57168 bytes from 327680 bytes)
+Flash: [=====     ]  47.7% (used 1499489 bytes from 3145728 bytes)
+Building .pio\build\esp32doit-devkit-v1\firmware.bin
+esptool v5.1.2
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+
+[SUCCESS] Took 80.00 seconds

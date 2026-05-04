@@ -1,0 +1,1345 @@
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.291 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.86 %
+│ 3. State Pred   : V_pred = 3.330 V | SOC = 94.86 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0387 V
+│ 5. Kalman Gain  : K[0] = -0.00156 | K[1] = -0.03809
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.86 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.887 ms
+│ - Beban CPU (Load)        : 51.6887 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.289 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.84 %
+│ 3. State Pred   : V_pred = 3.328 V | SOC = 94.84 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0386 V
+│ 5. Kalman Gain  : K[0] = -0.00095 | K[1] = -0.03528
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.84 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.615 ms
+│ - Beban CPU (Load)        : 51.6615 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.286 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.82 %
+│ 3. State Pred   : V_pred = 3.326 V | SOC = 94.82 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0397 V
+│ 5. Kalman Gain  : K[0] = -0.00038 | K[1] = -0.03272
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.83 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 513.068 ms
+│ - Beban CPU (Load)        : 51.3068 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.80 %
+│ 3. State Pred   : V_pred = 3.324 V | SOC = 94.81 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0418 V
+│ 5. Kalman Gain  : K[0] = 0.00016 | K[1] = -0.03039
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.81 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 508.817 ms
+│ - Beban CPU (Load)        : 50.8817 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.281 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.78 %
+│ 3. State Pred   : V_pred = 3.322 V | SOC = 94.79 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0410 V
+│ 5. Kalman Gain  : K[0] = 0.00068 | K[1] = -0.02825
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.78 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.523 ms
+│ - Beban CPU (Load)        : 51.9523 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.276 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.76 %
+│ 3. State Pred   : V_pred = 3.320 V | SOC = 94.76 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0443 V
+│ 5. Kalman Gain  : K[0] = 0.00119 | K[1] = -0.02628
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.76 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.402 ms
+│ - Beban CPU (Load)        : 51.7402 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.275 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.74 %
+│ 3. State Pred   : V_pred = 3.319 V | SOC = 94.74 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0436 V
+│ 5. Kalman Gain  : K[0] = 0.00166 | K[1] = -0.02447
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.73 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.625 ms
+│ - Beban CPU (Load)        : 51.9625 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.274 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.72 %
+│ 3. State Pred   : V_pred = 3.317 V | SOC = 94.71 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0429 V
+│ 5. Kalman Gain  : K[0] = 0.00213 | K[1] = -0.02279
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.70 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.180 ms
+│ - Beban CPU (Load)        : 51.6180 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.270 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.70 %
+│ 3. State Pred   : V_pred = 3.315 V | SOC = 94.68 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0454 V
+│ 5. Kalman Gain  : K[0] = 0.00258 | K[1] = -0.02123
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.67 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 515.823 ms
+│ - Beban CPU (Load)        : 51.5823 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.267 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.68 %
+│ 3. State Pred   : V_pred = 3.314 V | SOC = 94.65 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0469 V
+│ 5. Kalman Gain  : K[0] = 0.00301 | K[1] = -0.01979
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.64 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 511.363 ms
+│ - Beban CPU (Load)        : 51.1363 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.266 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.66 %
+│ 3. State Pred   : V_pred = 3.312 V | SOC = 94.62 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0463 V
+│ 5. Kalman Gain  : K[0] = 0.00344 | K[1] = -0.01844
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.60 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.721 ms
+│ - Beban CPU (Load)        : 51.7721 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.263 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.64 %
+│ 3. State Pred   : V_pred = 3.311 V | SOC = 94.58 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0479 V
+│ 5. Kalman Gain  : K[0] = 0.00384 | K[1] = -0.01719
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.56 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.540 ms
+│ - Beban CPU (Load)        : 52.0540 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.261 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.62 %
+│ 3. State Pred   : V_pred = 3.309 V | SOC = 94.54 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0485 V
+│ 5. Kalman Gain  : K[0] = 0.00424 | K[1] = -0.01601
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.52 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 504.501 ms
+│ - Beban CPU (Load)        : 50.4501 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.260 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.60 %
+│ 3. State Pred   : V_pred = 3.308 V | SOC = 94.50 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0481 V
+│ 5. Kalman Gain  : K[0] = 0.00462 | K[1] = -0.01492
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.48 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 515.436 ms
+│ - Beban CPU (Load)        : 51.5436 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.260 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.58 %
+│ 3. State Pred   : V_pred = 3.307 V | SOC = 94.46 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0468 V
+│ 5. Kalman Gain  : K[0] = 0.00499 | K[1] = -0.01390
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.43 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.442 ms
+│ - Beban CPU (Load)        : 51.6442 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.259 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.56 %
+│ 3. State Pred   : V_pred = 3.306 V | SOC = 94.41 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0465 V
+│ 5. Kalman Gain  : K[0] = 0.00536 | K[1] = -0.01293
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.39 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 510.543 ms
+│ - Beban CPU (Load)        : 51.0543 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.257 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.54 %
+│ 3. State Pred   : V_pred = 3.304 V | SOC = 94.37 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0473 V
+│ 5. Kalman Gain  : K[0] = 0.00571 | K[1] = -0.01203
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.34 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.855 ms
+│ - Beban CPU (Load)        : 52.0855 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.256 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.52 %
+│ 3. State Pred   : V_pred = 3.303 V | SOC = 94.32 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0471 V
+│ 5. Kalman Gain  : K[0] = 0.00606 | K[1] = -0.01118
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.29 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.323 ms
+│ - Beban CPU (Load)        : 51.6323 %
+│ - SRAM (Heap) Used        : 43.53 % (137732 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.254 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.50 %
+│ 3. State Pred   : V_pred = 3.302 V | SOC = 94.27 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0479 V
+│ 5. Kalman Gain  : K[0] = 0.00639 | K[1] = -0.01039
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.24 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 515.958 ms
+│ - Beban CPU (Load)        : 51.5958 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.253 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.48 %
+│ 3. State Pred   : V_pred = 3.301 V | SOC = 94.22 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0478 V
+│ 5. Kalman Gain  : K[0] = 0.00672 | K[1] = -0.00964
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.19 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.296 ms
+│ - Beban CPU (Load)        : 51.7296 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.253 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.46 %
+│ 3. State Pred   : V_pred = 3.300 V | SOC = 94.17 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0467 V
+│ 5. Kalman Gain  : K[0] = 0.00704 | K[1] = -0.00893
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.14 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.422 ms
+│ - Beban CPU (Load)        : 52.0422 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.252 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.44 %
+│ 3. State Pred   : V_pred = 3.299 V | SOC = 94.12 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0466 V
+│ 5. Kalman Gain  : K[0] = 0.00735 | K[1] = -0.00827
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.08 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 511.534 ms
+│ - Beban CPU (Load)        : 51.1534 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.252 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.42 %
+│ 3. State Pred   : V_pred = 3.298 V | SOC = 94.06 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0456 V
+│ 5. Kalman Gain  : K[0] = 0.00766 | K[1] = -0.00764
+│ 6. Output Final : SOC_EKF Terkoreksi = 94.03 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.941 ms
+│ - Beban CPU (Load)        : 51.9941 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.251 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.40 %
+│ 3. State Pred   : V_pred = 3.297 V | SOC = 94.01 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0455 V
+│ 5. Kalman Gain  : K[0] = 0.00795 | K[1] = -0.00706
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.97 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.075 ms
+│ - Beban CPU (Load)        : 51.6075 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.249 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.38 %
+│ 3. State Pred   : V_pred = 3.296 V | SOC = 93.95 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0466 V
+│ 5. Kalman Gain  : K[0] = 0.00823 | K[1] = -0.00650
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.91 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.403 ms
+│ - Beban CPU (Load)        : 51.7403 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.248 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.36 %
+│ 3. State Pred   : V_pred = 3.295 V | SOC = 93.89 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0466 V
+│ 5. Kalman Gain  : K[0] = 0.00851 | K[1] = -0.00598
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.85 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.883 ms
+│ - Beban CPU (Load)        : 52.0883 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.247 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.34 %
+│ 3. State Pred   : V_pred = 3.294 V | SOC = 93.83 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0466 V
+│ 5. Kalman Gain  : K[0] = 0.00878 | K[1] = -0.00548
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.79 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.625 ms
+│ - Beban CPU (Load)        : 51.9625 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.247 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.32 %
+│ 3. State Pred   : V_pred = 3.293 V | SOC = 93.77 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0456 V
+│ 5. Kalman Gain  : K[0] = 0.00904 | K[1] = -0.00502
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.73 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 510.397 ms
+│ - Beban CPU (Load)        : 51.0397 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.246 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.30 %
+│ 3. State Pred   : V_pred = 3.292 V | SOC = 93.71 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0457 V
+│ 5. Kalman Gain  : K[0] = 0.00930 | K[1] = -0.00458
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.67 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 518.030 ms
+│ - Beban CPU (Load)        : 51.8030 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.28 %
+│ 3. State Pred   : V_pred = 3.291 V | SOC = 93.65 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0458 V
+│ 5. Kalman Gain  : K[0] = 0.00955 | K[1] = -0.00418
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.61 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.610 ms
+│ - Beban CPU (Load)        : 52.0610 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.26 %
+│ 3. State Pred   : V_pred = 3.290 V | SOC = 93.59 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0448 V
+│ 5. Kalman Gain  : K[0] = 0.00979 | K[1] = -0.00379
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.54 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.255 ms
+│ - Beban CPU (Load)        : 52.0255 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.24 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 93.52 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0440 V
+│ 5. Kalman Gain  : K[0] = 0.01002 | K[1] = -0.00342
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.48 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.542 ms
+│ - Beban CPU (Load)        : 51.6542 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.22 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 93.46 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0431 V
+│ 5. Kalman Gain  : K[0] = 0.01025 | K[1] = -0.00308
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.41 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.028 ms
+│ - Beban CPU (Load)        : 51.7028 %
+│ - SRAM (Heap) Used        : 43.53 % (137724 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+[FIREBASE] Data berhasil dikirim (Interval 60s / Darurat)!
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.20 %
+│ 3. State Pred   : V_pred = 3.287 V | SOC = 93.39 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0422 V
+│ 5. Kalman Gain  : K[0] = 0.01046 | K[1] = -0.00276
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.35 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 510.395 ms
+│ - Beban CPU (Load)        : 51.0395 %
+│ - SRAM (Heap) Used        : 43.67 % (138176 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.18 %
+│ 3. State Pred   : V_pred = 3.286 V | SOC = 93.33 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0414 V
+│ 5. Kalman Gain  : K[0] = 0.01067 | K[1] = -0.00246
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.29 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 512.230 ms
+│ - Beban CPU (Load)        : 51.2230 %
+│ - SRAM (Heap) Used        : 44.17 % (139748 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.16 %
+│ 3. State Pred   : V_pred = 3.286 V | SOC = 93.27 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0406 V
+│ 5. Kalman Gain  : K[0] = 0.01087 | K[1] = -0.00218
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.22 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.776 ms
+│ - Beban CPU (Load)        : 51.7776 %
+│ - SRAM (Heap) Used        : 43.66 % (138144 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.14 %
+│ 3. State Pred   : V_pred = 3.285 V | SOC = 93.20 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0398 V
+│ 5. Kalman Gain  : K[0] = 0.01107 | K[1] = -0.00192
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.16 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.460 ms
+│ - Beban CPU (Load)        : 51.9460 %
+│ - SRAM (Heap) Used        : 43.66 % (138144 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.12 %
+│ 3. State Pred   : V_pred = 3.284 V | SOC = 93.14 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0390 V
+│ 5. Kalman Gain  : K[0] = 0.01126 | K[1] = -0.00167
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.09 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 518.735 ms
+│ - Beban CPU (Load)        : 51.8735 %
+│ - SRAM (Heap) Used        : 43.66 % (138144 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.10 %
+│ 3. State Pred   : V_pred = 3.283 V | SOC = 93.07 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0382 V
+│ 5. Kalman Gain  : K[0] = 0.01144 | K[1] = -0.00143
+│ 6. Output Final : SOC_EKF Terkoreksi = 93.03 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.986 ms
+│ - Beban CPU (Load)        : 51.7986 %
+│ - SRAM (Heap) Used        : 43.66 % (138144 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.08 %
+│ 3. State Pred   : V_pred = 3.282 V | SOC = 93.01 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0374 V
+│ 5. Kalman Gain  : K[0] = 0.01161 | K[1] = -0.00122
+│ 6. Output Final : SOC_EKF Terkoreksi = 92.97 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.949 ms
+│ - Beban CPU (Load)        : 51.7949 %
+│ - SRAM (Heap) Used        : 43.66 % (138144 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.245 V | I = 15.00 A
+│ 2. Open-Loop CC : SOC_CC = 93.06 %
+│ 3. State Pred   : V_pred = 3.282 V | SOC = 92.95 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0367 V
+│ 5. Kalman Gain  : K[0] = 0.01179 | K[1] = -0.00102
+│ 6. Output Final : SOC_EKF Terkoreksi = 92.90 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.356 ms
+│ - Beban CPU (Load)        : 52.0356 %
+│ - SRAM (Heap) Used        : 43.66 % (138144 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.83 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.93 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0068 V
+│ 5. Kalman Gain  : K[0] = 0.00457 | K[1] = -0.00485
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.93 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 518.503 ms
+│ - Beban CPU (Load)        : 51.8503 %
+│ - SRAM (Heap) Used        : 43.58 % (137876 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.83 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.92 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0068 V
+│ 5. Kalman Gain  : K[0] = 0.00457 | K[1] = -0.00485
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.92 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.567 ms
+│ - Beban CPU (Load)        : 51.6567 %
+│ - SRAM (Heap) Used        : 43.58 % (137876 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.82 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.91 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0067 V
+│ 5. Kalman Gain  : K[0] = 0.00456 | K[1] = -0.00485
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.91 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 513.370 ms
+│ - Beban CPU (Load)        : 51.3370 %
+│ - SRAM (Heap) Used        : 43.58 % (137876 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.81 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.90 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0067 V
+│ 5. Kalman Gain  : K[0] = 0.00456 | K[1] = -0.00485
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.90 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.574 ms
+│ - Beban CPU (Load)        : 51.9574 %
+│ - SRAM (Heap) Used        : 43.58 % (137876 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.81 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.89 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0067 V
+│ 5. Kalman Gain  : K[0] = 0.00455 | K[1] = -0.00485
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.89 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 506.882 ms
+│ - Beban CPU (Load)        : 50.6882 %
+│ - SRAM (Heap) Used        : 43.58 % (137876 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+[FIREBASE] Data berhasil dikirim (Interval 60s / Darurat)!
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.80 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.88 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0066 V
+│ 5. Kalman Gain  : K[0] = 0.00455 | K[1] = -0.00485
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.88 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.572 ms
+│ - Beban CPU (Load)        : 52.0572 %
+│ - SRAM (Heap) Used        : 43.67 % (138184 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.79 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.87 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0066 V
+│ 5. Kalman Gain  : K[0] = 0.00454 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.87 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.720 ms
+│ - Beban CPU (Load)        : 51.7720 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.79 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.86 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0066 V
+│ 5. Kalman Gain  : K[0] = 0.00454 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.86 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 512.526 ms
+│ - Beban CPU (Load)        : 51.2526 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.78 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.85 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0066 V
+│ 5. Kalman Gain  : K[0] = 0.00453 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.85 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.219 ms
+│ - Beban CPU (Load)        : 51.9219 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.77 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.84 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0065 V
+│ 5. Kalman Gain  : K[0] = 0.00453 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.84 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.635 ms
+│ - Beban CPU (Load)        : 51.9635 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.77 %
+│ 3. State Pred   : V_pred = 3.289 V | SOC = 86.83 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0065 V
+│ 5. Kalman Gain  : K[0] = 0.00452 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.83 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 511.744 ms
+│ - Beban CPU (Load)        : 51.1744 %
+│ - SRAM (Heap) Used        : 43.73 % (138360 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.76 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.82 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0065 V
+│ 5. Kalman Gain  : K[0] = 0.00452 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.82 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 511.958 ms
+│ - Beban CPU (Load)        : 51.1958 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.75 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.81 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0064 V
+│ 5. Kalman Gain  : K[0] = 0.00451 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.81 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 522.050 ms
+│ - Beban CPU (Load)        : 52.2050 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.75 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.80 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0064 V
+│ 5. Kalman Gain  : K[0] = 0.00451 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.80 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.766 ms
+│ - Beban CPU (Load)        : 51.9766 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.74 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.79 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0064 V
+│ 5. Kalman Gain  : K[0] = 0.00450 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.79 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.645 ms
+│ - Beban CPU (Load)        : 51.9645 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.73 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.78 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0064 V
+│ 5. Kalman Gain  : K[0] = 0.00450 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.78 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.095 ms
+│ - Beban CPU (Load)        : 51.7095 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.73 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.77 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0063 V
+│ 5. Kalman Gain  : K[0] = 0.00449 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.77 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 512.272 ms
+│ - Beban CPU (Load)        : 51.2272 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.72 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.76 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0063 V
+│ 5. Kalman Gain  : K[0] = 0.00449 | K[1] = -0.00484
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.76 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.475 ms
+│ - Beban CPU (Load)        : 51.7475 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.71 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.75 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0063 V
+│ 5. Kalman Gain  : K[0] = 0.00448 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.75 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.001 ms
+│ - Beban CPU (Load)        : 52.0001 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.71 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.75 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0063 V
+│ 5. Kalman Gain  : K[0] = 0.00448 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.74 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.355 ms
+│ - Beban CPU (Load)        : 52.0355 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.70 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.74 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0062 V
+│ 5. Kalman Gain  : K[0] = 0.00448 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.73 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.085 ms
+│ - Beban CPU (Load)        : 52.0085 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.69 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.73 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0062 V
+│ 5. Kalman Gain  : K[0] = 0.00447 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.72 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 514.193 ms
+│ - Beban CPU (Load)        : 51.4193 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.69 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.72 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0062 V
+│ 5. Kalman Gain  : K[0] = 0.00447 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.71 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 510.502 ms
+│ - Beban CPU (Load)        : 51.0502 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.68 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.71 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0061 V
+│ 5. Kalman Gain  : K[0] = 0.00446 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.70 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 515.924 ms
+│ - Beban CPU (Load)        : 51.5924 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.67 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.70 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0061 V
+│ 5. Kalman Gain  : K[0] = 0.00446 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.70 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.804 ms
+│ - Beban CPU (Load)        : 51.9804 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.67 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.69 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0061 V
+│ 5. Kalman Gain  : K[0] = 0.00445 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.69 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 518.384 ms
+│ - Beban CPU (Load)        : 51.8384 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.66 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.68 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0061 V
+│ 5. Kalman Gain  : K[0] = 0.00445 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.68 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.642 ms
+│ - Beban CPU (Load)        : 51.6642 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.65 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.67 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0060 V
+│ 5. Kalman Gain  : K[0] = 0.00444 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.67 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 519.948 ms
+│ - Beban CPU (Load)        : 51.9948 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.65 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.66 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0060 V
+│ 5. Kalman Gain  : K[0] = 0.00444 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.66 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 506.106 ms
+│ - Beban CPU (Load)        : 50.6106 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.64 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.65 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0060 V
+│ 5. Kalman Gain  : K[0] = 0.00443 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.65 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.943 ms
+│ - Beban CPU (Load)        : 51.6943 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.63 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.64 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0060 V
+│ 5. Kalman Gain  : K[0] = 0.00443 | K[1] = -0.00483
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.64 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 520.802 ms
+│ - Beban CPU (Load)        : 52.0802 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.63 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.63 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0059 V
+│ 5. Kalman Gain  : K[0] = 0.00442 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.63 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 509.967 ms
+│ - Beban CPU (Load)        : 50.9967 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.62 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.62 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0059 V
+│ 5. Kalman Gain  : K[0] = 0.00442 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.62 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.204 ms
+│ - Beban CPU (Load)        : 51.6204 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.61 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.61 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0059 V
+│ 5. Kalman Gain  : K[0] = 0.00441 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.61 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 515.791 ms
+│ - Beban CPU (Load)        : 51.5791 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.61 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.60 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0059 V
+│ 5. Kalman Gain  : K[0] = 0.00441 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.60 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 511.207 ms
+│ - Beban CPU (Load)        : 51.1207 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.60 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.60 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0058 V
+│ 5. Kalman Gain  : K[0] = 0.00441 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.59 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 517.407 ms
+│ - Beban CPU (Load)        : 51.7407 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.59 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.59 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0058 V
+│ 5. Kalman Gain  : K[0] = 0.00440 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.58 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 516.789 ms
+│ - Beban CPU (Load)        : 51.6789 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────┐
+│          MATRIKS KALKULASI EKF AKTIF         │
+├──────────────────────────────────────────────┤
+│ 1. Input Sensor : V_meas = 3.282 V | I = 5.00 A
+│ 2. Open-Loop CC : SOC_CC = 89.59 %
+│ 3. State Pred   : V_pred = 3.288 V | SOC = 86.58 %
+│ 4. Error (Inov) : V_meas - V_pred = -0.0058 V
+│ 5. Kalman Gain  : K[0] = 0.00439 | K[1] = -0.00482
+│ 6. Output Final : SOC_EKF Terkoreksi = 86.57 %
+├──────────────────────────────────────────────┤
+│   [ UTILISASI MEMORI & BEBAN PROSESOR ]      │
+│ - Waktu EKF (Loop sblmnya): 515.671 ms
+│ - Beban CPU (Load)        : 51.5671 %
+│ - SRAM (Heap) Used        : 43.66 % (138148 B)
+│ - Flash Memory Used       : 32.29 % (1499872 B)
+└──────────────────────────────────────────────┘
